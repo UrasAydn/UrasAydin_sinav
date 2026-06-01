@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\UrasAydin_sinav.props" />
+</Project>
